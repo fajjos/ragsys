@@ -1,0 +1,34 @@
+# Install latest releases (no versions specified). Running `pip install -r requirements.txt` will install
+# the most recent compatible versions available on PyPI for the active Python interpreter.
+# Minimum Python recommendation: 3.10
+
+# Core runtime
+pymongo
+fastapi
+uvicorn[standard]
+langchain
+langchain-ollama
+sentence-transformers
+python-dotenv
+pydantic
+pydantic-settings
+
+# Embeddings / tokenizers
+tiktoken
+
+# Frontend / API clients
+streamlit
+requests
+
+# Data and utilities
+numpy
+pandas
+rich
+typer
+
+# Optional / reporting
+plotly
+matplotlib
+
+# After a successful install, create a pinned lockfile for reproducible installs:
+# pip freeze > requirements-lock.txt
